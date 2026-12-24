@@ -1,4 +1,4 @@
-![Built with Love](https://forthebadge.com/images/badges/built-with-love.svg)
+![Built with Love](https://raw.githubusercontent.com/RemiH06/ReadMyWidgets/main/badges/built-with-love.svg)
 
 ```ascii
 ████████╗ █████╗ ███╗   ███╗ █████╗ ██╗   ██╗██╗     ██╗███████╗████████╗████████╗ ██████╗ 
